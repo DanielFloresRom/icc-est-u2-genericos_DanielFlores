@@ -25,5 +25,5 @@ En la ejecución del programa se probaron diferentes tipos de datos como `String
 
 ## Evidencia
 
-![Captura de salida en consola](assets/salida.png)
-![Captura del código](assets/main.png)
+![Captura de salida en consola](./src/assets/salida.png)
+![Captura del código](./src/assets/main.png)
